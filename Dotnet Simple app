@@ -1,0 +1,27 @@
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Hello! What's your name?");
+        string name = Console.ReadLine();
+
+        Console.WriteLine($"Nice to meet you, {name}!");
+
+        Console.WriteLine("Enter a number:");
+        int num1 = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Enter another number:");
+        int num2 = int.Parse(Console.ReadLine());
+
+        int sum = Add(num1, num2);
+
+        Console.WriteLine($"The sum is: {sum}");
+    }
+
+    static int Add(int a, int b)
+    {
+        return a + b;
+    }
+}
